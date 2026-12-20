@@ -1,0 +1,8 @@
+{
+  "driverId": "anesyhlmax.word-meaning",
+  "driverName": "Word Meaning",
+  "driverVersion": "0.1.0",
+  "description": "Attach a meaning to any word in a text element. The word gets an underline and shows its meaning when you hover it.",
+  "main": "main.js",
+  "permissions": ["dom", "scene", "storage"]
+}
